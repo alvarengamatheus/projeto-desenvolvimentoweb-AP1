@@ -1,0 +1,141 @@
+/*====Cabeçalho (Flex) ====*/
+header { 
+    background-color: navy ; 
+    border-bottom: 1px solid #ccc; 
+}
+/*Reset básico de espaçamento do documento*/
+html, body {
+    margin: 0;
+    padding: 0;
+}
+/* Cor padrã do texto do site */
+body {
+    color: white
+}
+/* Layout do header com flexbox */
+header nav {
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 1rem ;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+/* Logo da empresa */
+header nav img {
+    order: 1;
+    width: clamp(90px, 18vw, 160px);
+    height: auto;
+    flex: 0 0 auto;
+}
+/* Título e navegação */
+header nav h1 { 
+    margin: 0; 
+    font-size: 1.25rem;
+}
+/* Lista do menu principal (itens lado a lado) */
+header nav ul { 
+    display: flex;
+    order: 2; 
+    margin: 0;  
+    margin-left: auto;
+    gap: 1rem; 
+    flex: 0 1 auto;
+    min-width: 0;
+    list-style: none;
+}
+/* Itens do menu */
+header nav ul li { 
+    margin: 0; 
+}
+/* Links do menu */
+header nav a { 
+    text-decoration: none; 
+    color: white; 
+    padding: .25rem .5rem; 
+}
+/* Efeito hover nos links do menu */
+header nav a:hover { 
+    color: white; 
+    border-radius: 4px;
+    text-decoration: none;
+}
+/*==== Corpo do site ====*/
+main { 
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    background-color: orangered;
+    max-width: 1100px; 
+    margin: 1rem auto; 
+    padding: 0 2rem;
+    padding-bottom: 1rem; 
+}
+/* Grid com 2 colunas apenas na pagina home */
+body#home main {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+}
+/* Títulos com cor clara */
+h2, h3 {
+    color: white;
+}
+/* Cartões de produtos */
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+/* Grid dos cartões de produtos */
+.cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+/* Tamanho para as Imagens */
+nav img { 
+    width: 160px; 
+    height: auto; 
+}
+/* Imagens e vídeos responsivos */
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+/*Breakpoint mobile até 768px */
+@media (max-width: 768px) {
+    header nav { 
+        flex-direction: row; 
+        gap: .5rem; 
+        text-align: center; 
+    }
+    header nav img { 
+        width: clamp(80px, 22vw, 120px); 
+    }
+    header nav ul { 
+        flex-direction: row; 
+        align-items: center; 
+        gap: .5rem 
+    }
+    header nav a { 
+        font-size: .9rem; 
+        padding: .2rem .4rem; 
+    }
+    /* Grid no mobile continuam com 1 coluna */
+    .cards { 
+        grid-template-columns: 1fr; 
+    }
+}
+/* Breakpoint para telas maiores que 980px */
+@media (min-width: 980px) {
+    .cards { grid-template-columns: repeat(2
+        , 1fr); }
+}
+/*==== Rodapé ====*/
+footer {
+    color:black
+}
+

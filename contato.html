@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato - SportShop</title>
+  <link rel="stylesheet" href="css/styles.css" />
+ </head>
+  <body>
+    <!--Cabeçalho com navegação principal-->
+    <header>
+      <nav>
+        <a href="index.html">
+          <img src = "SportShop Logo PNG Transparente.jpg" alt = "Logo da SportShop" />
+        </a>
+        <ul id="menu" class="menu">
+            <li><a href="index.html"> Home </a></li>
+            <li><a href="serviços.html"> Serviços </a></li>
+            <li><a href="sobre.html"> Sobre </a></li>
+            <li><a href="contato.html"> Contato </a></li>
+        </ul>
+        </nav>
+    </header>
+    <!--Conteúdo da página de contato-->
+    <main>
+        <section>
+            <article>
+                <div class="container">
+                    <h2> Fale Conosco! </h2>
+                    <p> Estamos aqui para ajudar! Se você tiver alguma dúvida, sugestão ou precisar de assistência, não hesite em entrar em contato conosco. Nossa equipe de atendimento ao cliente está pronta para oferecer o suporte que você precisa. </p>
+                    <p> Você pode nos contatar através dos seguintes meios: </p>
+<!-- Formulário acessível: labels conectados por for/id, autocomplete e required -->
+                    <form id = "contact-form">
+                        <label for="name"> Nome: </label>
+                        <input type="text" id="name" name="name" required />
+                        <br />
+                        <label for="email"> Email: </label>
+                        <input type="email" id="email" name="email" required />
+                        <br />
+                        <button type="submit"> Enviar </button>
+                        <p> Ao enviar seu nome e email, nós entraremos em contato o mais rápido o possível! </p>
+                    </form>
+<!--Fiz isso só para os usuários terem mais opções de contato-->
+                    <p> Se prefirir nos contate através </p>
+                    <ul>
+                        <li>Telefone: +55(11) 1234-5678</li>
+                        <li>Email: SportShop@gmail.com</li>
+                        <li>Endereço: Rua dos Esportes, 123, Rio de Janeiro, RJ</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+    </main>
+    <!--Rodapé-->
+    <footer>
+        <p> &copy; 2025 SportShop. Todos os direitos reservados. </p>
+    </footer>
+  </body>
+</html>
